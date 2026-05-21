@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jean Chrysostome KRA | Portfolio & CV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bleunuit: {
+                            800: '#0a0f24',
+                            900: '#050814',
+                            950: '#02040a',
+                        },
+                        rosevibrant: {
+                            400: '#f472b6',
+                            500: '#ec4899',
+                            600: '#db2777',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        
+        /* Animation subtile pour les éléments particuliers */
+        .glow-effect {
+            box-shadow: 0 0 20px rgba(236, 72, 153, 0.15);
+        }
+        .glow-effect:hover {
+            box-shadow: 0 0 30px rgba(236, 72, 153, 0.35);
+        }
+    </style>
+</head>
+<body class="bg-bleunuit-950 text-slate-100 antialiased selection:bg-rosevibrant-500 selection:text-white">
+
+    <header class="sticky top-0 z-50 backdrop-blur-xl bg-bleunuit-950/70 border-b border-rosevibrant-500/10">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-extrabold bg-gradient-to-r from-rosevibrant-400 to-pink-600 bg-clip-text text-transparent tracking-tighter">JCK.</a>
+            <nav class="hidden md:flex space-x-8 text-sm font-semibold text-slate-300">
+                <a href="#accueil" class="hover:text-rosevibrant-400 transition-colors">Accueil</a>
+                <a href="#a-propos" class="hover:text-rosevibrant-400 transition-colors">Vision</a>
+                <a href="#portfolio" class="hover:text-rosevibrant-400 transition-colors">Portfolio</a>
+                <a href="#competences" class="hover:text-rosevibrant-400 transition-colors">Compétences</a>
+                <a href="#parcours" class="hover:text-rosevibrant-400 transition-colors">Parcours</a>
+            </nav>
+            <a href="#contact" class="bg-gradient-to-r from-rosevibrant-500 to-pink-600 hover:from-rosevibrant-600 hover:to-pink-700 text-white font-bold px-5 py-2 rounded-xl text-sm transition-all duration-300 shadow-lg shadow-rosevibrant-500/20 hover:shadow-rosevibrant-500/40">
+                Me contacter
+            </a>
+        </div>
+    </header>
+
+    <section id="accueil" class="relative min-h-[calc(100vh-4rem)] flex items-center justify-center py-20 px-4 overflow-hidden">
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-rosevibrant-600/10 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-[120px] pointer-events-none"></div>
+        
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span class="text-rosevibrant-400 font-bold tracking-widest uppercase text-[10px] bg-rosevibrant-500/10 px-4 py-1.5 rounded-full border border-rosevibrant-500/20 fallback-glow">
+                Créateur de Contenu & Slasher Digital
+            </span>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mt-6 mb-6 tracking-tight leading-none">
+                Jean Chrysostome <span class="bg-gradient-to-r from-rosevibrant-400 via-pink-500 to-purple-400 bg-clip-text text-transparent">KRA</span>
+            </h1>
+            <p class="text-lg md:text-2xl font-medium text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                À la croisée du <span class="text-rosevibrant-400 font-semibold">Design Graphique</span> , du <span class="text-white border-b-2 border-rosevibrant-500">Montage Vidéo</span>  et des <span class="text-pink-400 font-semibold">Stratégies Digitales</span>.
+            </p>
+            <p class="text-slate-400 mt-6 max-w-xl mx-auto text-sm md:text-base font-light">
+                J'accompagne les entreprises dans la construction d'identités visuelles et numériques fortes , en fusionnant innovation technologique et pertinence créative[cite: 65].
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#portfolio" class="w-full sm:w-auto bg-gradient-to-r from-rosevibrant-500 to-pink-600 hover:from-rosevibrant-600 hover:to-pink-700 text-white font-bold px-8 py-3.5 rounded-xl transition-all duration-300 shadow-xl shadow-rosevibrant-500/20 hover:shadow-rosevibrant-500/40 text-center">
+                    Explorer le portfolio
+                </a>
+                <a href="#parcours" class="w-full sm:w-auto border border-slate-800 hover:border-rosevibrant-500/40 bg-bleunuit-900/60 text-slate-300 px-8 py-3.5 rounded-xl transition-all duration-300 text-center">
+                    Mon parcours
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="a-propos" class="py-28 border-t border-rosevibrant-500/5 bg-bleunuit-900/20">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-extrabold text-white mb-6">
+                        Qui suis-je ? <span class="text-rosevibrant-500">[cite: 58]</span>
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed mb-4 font-light">
+                        Étudiant en Sciences de l'Information et de la Communication, j'allie la théorie stratégique à la pratique de terrain : Cadreur, Monteur, Community Manager et Graphiste[cite: 59, 60]. 
+                    </p>
+                    <p class="text-slate-300 leading-relaxed font-light">
+                        De la naissance d'un univers de marque jusqu'à la mise en scène de formats vidéos dynamiques [cite: 63], mon approche cherche constamment l'équilibre entre la rigueur technique [cite: 63] et l'impact esthétique.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-bleunuit-900 to-bleunuit-800 p-8 rounded-2xl border border-rosevibrant-500/10 relative glow-effect transition-all duration-300">
+                    <div class="absolute -top-3 right-4 bg-rosevibrant-500 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-1 rounded-md">
+                        IA & Futurism
+                    </div>
+                    <h3 class="text-lg font-bold text-rosevibrant-400 mb-3">
+                        <i class="fa-solid fa-wand-magic-sparkles mr-2"></i> L'IA & la Création [cite: 64]
+                    </h3>
+                    <p class="text-sm text-slate-400 leading-relaxed font-light">
+                        Profondément tourné vers l'avenir, je consacre mes recherches universitaires et ma veille à **l'impact de l'Intelligence Artificielle sur la création graphique**[cite: 64]. Mon objectif : fusionner l'innovation technologique et la pertinence créative pour donner vie à vos projets les plus ambitieux[cite: 65].
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-28 border-t border-rosevibrant-500/5" x-data="{ tab: 'all' }">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-white mb-4">Mes Réalisations</h2>
+                <p class="text-slate-400 max-w-xl mx-auto text-sm font-light">Une immersion dans quelques-uns de mes travaux, mêlant projets réels et concepts graphiques fictifs[cite: 68].</p>
+                
+                <div class="flex flex-wrap justify-center gap-2 mt-8">
+                    <button @click="tab = 'all'" :class="tab === 'all' ? 'bg-rosevibrant-500 text-white shadow-lg shadow-rosevibrant-500/20' : 'bg-bleunuit-900 text-slate-400 hover:bg-bleunuit-800'" class="px-5 py-2 rounded-xl text-xs font-bold uppercase tracking-wider transition-all duration-300">Tous [cite: 55]</button>
+                    <button @click="tab = 'branding'" :class="tab === 'branding' ? 'bg-rosevibrant-500 text-white shadow-lg shadow-rosevibrant-500/20' : 'bg-bleunuit-900 text-slate-400 hover:bg-bleunuit-800'" class="px-5 py-2 rounded-xl text-xs font-bold uppercase tracking-wider transition-all duration-300">Logos & Branding [cite: 72]</button>
+                    <button @click="tab = 'print'" :class="tab === 'print' ? 'bg-rosevibrant-500 text-white shadow-lg shadow-rosevibrant-500/20' : 'bg-bleunuit-900 text-slate-400 hover:bg-bleunuit-800'" class="px-5 py-2 rounded-xl text-xs font-bold uppercase tracking-wider transition-all duration-300">Affiches / Posters [cite: 73]</button>
+                    <button @click="tab = 'social'" :class="tab === 'social' ? 'bg-rosevibrant-500 text-white shadow-lg shadow-rosevibrant-500/20' : 'bg-bleunuit-900 text-slate-400 hover:bg-bleunuit-800'" class="px-5 py-2 rounded-xl text-xs font-bold uppercase tracking-wider transition-all duration-300">Social Media [cite: 75]</button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div x-show="tab === 'all' || tab === 'branding'" class="group bg-bleunuit-900/40 rounded-2xl border border-rosevibrant-500/5 overflow-hidden hover:border-rosevibrant-500/30 transition-all duration-300 glow-effect">
+                    <div class="aspect-video bg-bleunuit-800 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-rosevibrant-600/20 to-purple-600/20 group-hover:scale-105 transition-transform duration-500"></div>
+                        <i class="fa-solid fa-crown text-3xl text-rosevibrant-400/40"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold text-rosevibrant-400 uppercase tracking-widest">Identité Visuelle</span>
+                        <h3 class="text-lg font-bold text-white mt-1">Kam's Event [cite: 77, 78]</h3>
+                        <p class="text-xs text-slate-400 mt-2 font-light">Conception de l'univers visuel, de la charte de couleurs et du logo pour la marque événementielle[cite: 72, 76, 77, 78].</p>
+                    </div>
+                </div>
+
+                <div x-show="tab === 'all' || tab === 'branding'" class="group bg-bleunuit-900/40 rounded-2xl border border-rosevibrant-500/5 overflow-hidden hover:border-rosevibrant-500/30 transition-all duration-300 glow-effect">
+                    <div class="aspect-video bg-bleunuit-800 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-blue-600/20 to-rosevibrant-500/10 group-hover:scale-105 transition-transform duration-500"></div>
+                        <i class="fa-solid fa-seedling text-3xl text-rosevibrant-400/40"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold text-rosevibrant-400 uppercase tracking-widest">Branding / Logo</span>
+                        <h3 class="text-lg font-bold text-white mt-1">Douam & StéCy's Farm [cite: 79, 90]</h3>
+                        <p class="text-xs text-slate-400 mt-2 font-light">Création d'identités épurées et d'emblèmes vectoriels pour des projets agricoles modernes[cite: 72, 76, 79, 90].</p>
+                    </div>
+                </div>
+
+                <div x-show="tab === 'all' || tab === 'print'" class="group bg-bleunuit-900/40 rounded-2xl border border-rosevibrant-500/5 overflow-hidden hover:border-rosevibrant-500/30 transition-all duration-300 glow-effect">
+                    <div class="aspect-video bg-bleunuit-800 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-pink-600/30 to-purple-900/30 group-hover:scale-105 transition-transform duration-500"></div>
+                        <i class="fa-solid fa-masks-theater text-3xl text-rosevibrant-400/40"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold text-rosevibrant-400 uppercase tracking-widest">Affiche Événementielle [cite: 73]</span>
+                        <h3 class="text-lg font-bold text-white mt-1">UCAO-UUA Semaine Culturelle [cite: 142, 143]</h3>
+                        <p class="text-xs text-slate-400 mt-2 font-light">Direction artistique et création des supports print/digitaux pour les grands rassemblements universitaires[cite: 96, 115, 142, 143].</p>
+                    </div>
+                </div>
+
+                <div x-show="tab === 'all' || tab === 'social'" class="group bg-bleunuit-900/40 rounded-2xl border border-rosevibrant-500/5 overflow-hidden hover:border-rosevibrant-500/30 transition-all duration-300 glow-effect">
+                    <div class="aspect-video bg-bleunuit-800 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-rosevibrant-500/20 to-blue-900/40 group-hover:scale-105 transition-transform duration-500"></div>
+                        <i class="fa-solid fa-basket-shopping text-3xl text-rosevibrant-400/40"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold text-rosevibrant-400 uppercase tracking-widest">Community Management</span>
+                        <h3 class="text-lg font-bold text-white mt-1">Nayou & Aves Brand [cite: 277, 291]</h3>
+                        <p class="text-xs text-slate-400 mt-2 font-light">Production de grilles de contenus, visuels produits d'allaitement, catalogues et univers e-commerce[cite: 276, 288, 293].</p>
+                    </div>
+                </div>
+
+                <div x-show="tab === 'all' || tab === 'print'" class="group bg-bleunuit-900/40 rounded-2xl border border-rosevibrant-500/5 overflow-hidden hover:border-rosevibrant-500/30 transition-all duration-300 glow-effect">
+                    <div class="aspect-video bg-bleunuit-800 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-orange-600/20 to-rosevibrant-600/20 group-hover:scale-105 transition-transform duration-500"></div>
+                        <i class="fa-solid fa-compact-disc text-3xl text-rosevibrant-400/40"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold text-rosevibrant-400 uppercase tracking-widest">Affiche Conceptuelle [cite: 73]</span>
+                        <h3 class="text-lg font-bold text-white mt-1">Abidjan Retro Vibes [cite: 243, 244]</h3>
+                        <p class="text-xs text-slate-400 mt-2 font-light">Mise en page graphique originale mixant des codes vintages et la culture urbaine abidjanaise moderne[cite: 240, 243, 244, 258].</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="competences" class="py-28 border-t border-rosevibrant-500/5 bg-bleunuit-900/20">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-white">Mon Écosystème Technique [cite: 12, 25]</h2>
+                <p class="text-slate-400 mt-2 text-sm font-light">Les leviers et logiciels activés pour concrétiser vos visions créatives.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-bleunuit-900 p-6 rounded-2xl border border-rosevibrant-500/5">
+                    <div class="w-12 h-12 bg-rosevibrant-500/10 border border-rosevibrant-500/20 text-rosevibrant-400 flex items-center justify-center rounded-xl text-xl mb-4">
+                        <i class="fa-solid fa-bezier-curve"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Création Graphique [cite: 34]</h3>
+                    <ul class="space-y-2 text-xs text-slate-400 uppercase tracking-wider font-semibold">
+                        <li><span class="text-rosevibrant-500 mr-2">//</span> Adobe Photoshop [cite: 26]</li>
+                        <li><span class="text-rosevibrant-500 mr-2">//</span> Adobe Illustrator [cite: 26]</li>
+                        <li><span class="text-rosevibrant-500 mr-2">//</span> Adobe InDesign [cite: 27]</li>
+                    </ul>
+                </div>
+
+                <div class="bg-bleunuit-900 p-6 rounded-2xl border border-rosevibrant-500/5">
+                    <div class="w-12 h-12 bg-pink-500/10 border border-pink-500/20 text-pink-400 flex items-center justify-center rounded-xl text-xl mb-4">
+                        <i class="fa-solid fa-clapperboard"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Production Vidéo</h3>
+                    <ul class="space-y-2 text-xs text-slate-400 uppercase tracking-wider font-semibold">
+                        <li><span class="text-pink-400 mr-2">//</span> Cadrage & Régie [cite: 38, 59]</li>
+                        <li><span class="text-pink-400 mr-2">//</span> Adobe Premiere Pro [cite: 28]</li>
+                        <li><span class="text-pink-400 mr-2">//</span> Montage Télé & Radio [cite: 37, 40]</li>
+                    </ul>
+                </div>
+
+                <div class="bg-bleunuit-900 p-6 rounded-2xl border border-rosevibrant-500/5">
+                    <div class="w-12 h-12 bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center rounded-xl text-xl mb-4">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Digital & Web</h3>
+                    <ul class="space-y-2 text-xs text-slate-400 uppercase tracking-wider font-semibold">
+                        <li><span class="text-purple-400 mr-2">//</span> Community Management [cite: 41, 59]</li>
+                        <li><span class="text-purple-400 mr-2">//</span> Intégration Web UI/UX </li>
+                        <li><span class="text-purple-400 mr-2">//</span> Stratégie Média [cite: 34, 42]</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="parcours" class="py-28 border-t border-rosevibrant-500/5">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-white">Expériences & Formations [cite: 35, 43]</h2>
+                <p class="text-slate-400 mt-2 text-sm font-light">L'historique professionnel qui forge mes compétences au quotidien[cite: 34].</p>
+            </div>
+
+            <div class="relative border-l border-rosevibrant-500/20 ml-4 md:ml-32 space-y-12">
+                
+                <div class="relative pl-8">
+                    <div class="absolute -left-[5px] top-2 w-2 h-2 rounded-full bg-rosevibrant-500 ring-4 ring-rosevibrant-500/20"></div>
+                    <div class="absolute left-[-130px] top-1 hidden md:block text-right w-28 text-xs font-bold text-rosevibrant-400 uppercase tracking-widest">
+                        2024 - 2025 [cite: 39]
+                    </div>
+                    <span class="md:hidden block text-xs font-bold text-rosevibrant-400 mb-1">Août 2024 – Février 2025 [cite: 39]</span>
+                    <h3 class="text-base font-bold text-white">Stagiaire Montage — RTI PUBLICITÉ [cite: 39]</h3>
+                    <p class="text-xs text-slate-400 mt-1 font-light">Vérification de la conformité des spots publicitaires avant le passage à l'antenne et montage de formats dédiés pour la télévision[cite: 40].</p>
+                </div>
+
+                <div class="relative pl-8">
+                    <div class="absolute -left-[5px] top-2 w-2 h-2 rounded-full bg-slate-700"></div>
+                    <div class="absolute left-[-130px] top-1 hidden md:block text-right w-28 text-xs font-bold text-slate-500 uppercase tracking-widest">
+                        2021 - 2025 [cite: 41]
+                    </div>
+                    <span class="md:hidden block text-xs font-bold text-slate-500 mb-1">Juillet 2021 - Janvier 2025 [cite: 41]</span>
+                    <h3 class="text-base font-bold text-slate-300">Social Media Manager — Collège Père Guillaume [cite: 41]</h3>
+                    <p class="text-xs text-slate-400 mt-1 font-light">Gestion de la communication interne de l'établissement et animation complète de l'image numérique sur les réseaux sociaux[cite: 41, 42].</p>
+                </div>
+
+                <div class="relative pl-8">
+                    <div class="absolute -left-[5px] top-2 w-2 h-2 rounded-full bg-slate-700"></div>
+                    <div class="absolute left-[-130px] top-1 hidden md:block text-right w-28 text-xs font-bold text-slate-500 uppercase tracking-widest">
+                        Juillet 2021 [cite: 36]
+                    </div>
+                    <span class="md:hidden block text-xs font-bold text-slate-500 mb-1">Juillet 2021 - Septembre 2021 [cite: 36]</span>
+                    <h3 class="text-base font-bold text-slate-300">Technicien Régie & Spots — Radio Paix Sanwi [cite: 36]</h3>
+                    <p class="text-xs text-slate-400 mt-1 font-light">Confection de spots audios publicitaires [cite: 37] et gestion technique de la régie radio en direct[cite: 38].</p>
+                </div>
+
+                <div class="relative pl-8">
+                    <div class="absolute -left-[5px] top-2 w-2 h-2 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></div>
+                    <div class="absolute left-[-130px] top-1 hidden md:block text-right w-28 text-xs font-bold text-blue-400 uppercase tracking-widest">
+                        Cursus LMD [cite: 44, 46]
+                    </div>
+                    <span class="md:hidden block text-xs font-bold text-blue-400 mb-1">Formations [cite: 43]</span>
+                    <h3 class="text-base font-bold text-white">Sciences de la Communication [cite: 44, 46]</h3>
+                    <p class="text-xs text-slate-400 mt-1 font-light">Master 1 en cours [cite: 46] & Licence 3 obtenue en Option Médias, Création, Production[cite: 44, 45].</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-28 border-t border-rosevibrant-500/5 bg-bleunuit-900/10">
+        <div class="max-w-md mx-auto px-4">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-extrabold text-white">On collabore ?</h2>
+                <p class="text-slate-400 mt-2 text-xs uppercase tracking-wider font-semibold">Une idée ? Un besoin graphique ou de montage ?</p>
+            </div>
+
+            <form action="#" method="POST" class="space-y-5">
+                <div>
+                    <input type="text" placeholder="VOTRE NOM" required class="w-full bg-bleunuit-900 border border-slate-800 focus:border-rosevibrant-500/40 rounded-xl px-4 py-3.5 text-white focus:outline-none transition-all duration-300 text-xs tracking-wider font-medium placeholder:text-slate-600">
+                </div>
+                <div>
+                    <input type="email" placeholder="ADRESSE EMAIL" required class="w-full bg-bleunuit-900 border border-slate-800 focus:border-rosevibrant-500/40 rounded-xl px-4 py-3.5 text-white focus:outline-none transition-all duration-300 text-xs tracking-wider font-medium placeholder:text-slate-600">
+                </div>
+                <div>
+                    <textarea rows="4" placeholder="VOTRE MESSAGE" required class="w-full bg-bleunuit-900 border border-slate-800 focus:border-rosevibrant-500/40 rounded-xl px-4 py-3.5 text-white focus:outline-none transition-all duration-300 text-xs tracking-wider font-medium placeholder:text-slate-600"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-gradient-to-r from-rosevibrant-500 to-pink-600 hover:from-rosevibrant-600 hover:to-pink-700 text-white font-bold py-4 rounded-xl text-xs uppercase tracking-widest transition-all duration-300 shadow-xl shadow-rosevibrant-500/10 hover:shadow-rosevibrant-500/30">
+                    Déclencher l'envoi
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="border-t border-rosevibrant-500/5 py-10 text-center text-[11px] text-slate-500 font-medium tracking-wide">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 Jean Chrysostome KRA. Tous droits réservés.</p>
+            <div class="flex space-x-6 text-sm text-slate-400">
+                <a href="https://linkedin.com/in/JeanchrysostomeKra" target="_blank" class="hover:text-rosevibrant-400 transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="hover:text-rosevibrant-400 transition-colors" title="@_graphihobby_"><i class="fa-solid fa-camera-retro"></i></a> [cite: 338]
+                <a href="mailto:chrysostomekra15@gmail.com" class="hover:text-rosevibrant-400 transition-colors"><i class="fa-regular fa-envelope"></i></a> [cite: 6]
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
